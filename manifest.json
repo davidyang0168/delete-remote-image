@@ -1,0 +1,9 @@
+{
+  "id": "delete-remote-image",
+  "name": "Delete Remote Image",
+  "version": "1.2.0",
+  "minAppVersion": "0.15.0",
+  "description": "从 cfbed 图床删除图片（支持 Token 鉴权）",
+  "author": "YourName",
+  "isDesktopOnly": true
+}
